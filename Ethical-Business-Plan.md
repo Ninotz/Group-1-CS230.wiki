@@ -1,5 +1,4 @@
 # Item 1: Ethical Business Plan
-# ITEM 1: Ethical Business Plan
 
 ## A. Company Name
 **RoombaH2O**
