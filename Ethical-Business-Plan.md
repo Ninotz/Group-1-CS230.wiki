@@ -62,7 +62,7 @@ To maintain transparency, RoombaH2O will publish environmental impact reports, d
 
 # OKR2
 
-## 1.C.1. OKRs:
+## 2.C.1. OKRs:
 Promote environmental protection by conducting Environmental Impact Assessments (EIAs) for all operational areas to ensure minimal disruption to local environments.
 
 ## 2.C.2 Metrics:
@@ -92,5 +92,42 @@ A potential ethical impact related to this OKR is the reduction of ocean waste, 
 
 ## 2.C.4 Ethical Safeguards:
 To address ethical issues, RoombaH2O will implement several safeguards. Experts will conduct Environmental Impact Assessments (EIAs) to evaluate potential disruptions to local marine habitats, ensuring minimal harm to ecosystems. RoombaH2O will also engage with local communities through informational sessions to explain the technology and purpose of the autonomous cleaning vessels. Data privacy will be prioritized to build public trust, ensuring that environmental data collected by sensors (e.g., water quality, pollution levels) is used strictly for environmental improvement and not for surveillance or unauthorized purposes.
+
+# OKR3
+
+## 3.C.1 OKRs:
+RoombaH2O intends to expand globally, targeting 20 high-pollution areas in its first year to collect 1 million tons of waste. It aims to increase outreach and support for clean-up initiatives by collaborating with 15 environmental organizations. Key stakeholders include coastal communities, environmental groups, and government bodies, all of whom either benefit from or contribute to RoombaH2O's mission. The company's target audience includes both local communities and regulatory organizations dedicated to environmental protection.
+
+## 3.C.2 Metrics:
+Progress will be measured using four key metrics:
+1. Deployment in 20 new pollution zones.
+2. Waste removal totaling 1 million tons.
+3. Establishment of 15 partnerships with environmental organizations.
+4. Achievement of an 85% stakeholder satisfaction rate.
+
+These indicators will assess RoombaH2O's global success and environmental impact.
+
+## 3.C.3 Ethical Impact(s)/Issue(s):
+RoombaH2O faces ethical challenges in resource distribution, ecosystem protection, and collaboration. High-income regions may receive more attention, resulting in unequal distribution. Deploying robots in sensitive habitats may harm ecosystems if not carefully monitored. Furthermore, collaborations with entities that prioritize economic gain over environmental integrity may conflict with RoombaH2O's mission.
+
+### Expected Ethical Impact Risk Table:
+
+| Stakeholder                  | Financial Risk | Privacy Risk | Conflicting Interest Risk | Violation of Rights |
+|------------------------------|----------------|--------------|---------------------------|----------------------|
+| Marine Life                  | Low            | High         | Low                       | High                 |
+| Local Communities            | Mid            | Low          | Mid                       | Mid                  |
+| Environmental NGOs           | Mid            | Mid          | Mid                       | Mid                  |
+| RoombaH2O                    | High           | Mid          | Mid                       | Low                  |
+| Customers                    | Mid            | Low          | Low                       | Mid                  |
+
+### Analysis of Ethical Impact Risk:
+- **Marine Life**: Marine life faces low financial risk but high environmental risk, as the robots' autonomous operations may disrupt local ecosystems. The risk of conflicting interests is low because marine life does not engage in economic transactions. However, the risk of rights violations is high, as harming ecosystems raises serious environmental justice concerns.
+- **Local Communities**: These communities face medium financial risk due to the costs associated with implementing the technology. Environmental risks are high, as RoombaH2O’s operations may have significant ecological impacts. Conflicting interests are moderate, especially if local governments prioritize economic growth over environmental health. Rights violations are also a moderate risk, as local concerns may be overlooked in favor of corporate goals.
+- **Non-Government Organizations (NGOs)**: NGOs face medium financial risks if conflicts arise from partnerships with RoombaH2O, which could jeopardize funding. Environmental risks are moderate, as NGOs must ensure activities do not harm ecosystems. Conflicting interests are also medium, especially if the company's goals do not align with environmental priorities. NGOs also face moderate risks of rights violations if community interests are overlooked.
+- **RoombaH2O**: The company faces high financial risks from potential ethical breaches that could damage its reputation and cause financial loss. Environmental risks are medium, as the technology must be used responsibly to avoid ecosystem harm. Moderate conflicts of interest may arise if partnerships influence business decisions that deviate from environmental ethics. The likelihood of rights violations is low, reflecting the company’s commitment to ethical behavior.
+- **Customers**: RoombaH2O users face medium financial risks due to potential hidden costs associated with maintenance, which may strain their budgets. Environmental risks are low because customers are more concerned with operational effectiveness than environmental impact. Conflicting interests are unlikely, as customer priorities typically align with RoombaH2O's mission. However, there is a moderate risk of rights violations due to misleading advertising or lack of transparency about product capabilities.
+
+## 3.C.4 Ethical Safeguards:
+To address these concerns, RoombaH2O will prioritize high-pollution zones equitably, conduct ecological impact assessments with experts, and employ real-time monitoring to minimize environmental disruption. Public guidelines will outline partnership standards, and feedback from various stakeholders will be solicited quarterly to ensure a balanced perspective.
 
 
