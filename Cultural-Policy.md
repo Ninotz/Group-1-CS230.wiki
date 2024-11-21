@@ -17,9 +17,13 @@ Our passion for protecting the environment, coupled with a strong sense of commu
 This fear drives our actions with a sense of urgency that propels us to act swiftly and decisively. While we believe that technological innovation plays a critical role in the solution, we are equally committed to respecting and preserving the natural world in all our endeavors.
 
 ## 2.C. Summary
-- **Innovation**  
-- **Sustainability**  
-- **Collaboration**  
-- **Passion**  
-- **Integrity**  
-- **Environmental Stewardship**
+
+To summarize, RoombaH2O’s cultural policy is built around six fundamental values:
+
+- **Innovation**: Driving the development of advanced technologies to protect our oceans.  
+- **Sustainability**: Ensuring all decisions prioritize the long-term health of the planet.  
+- **Collaboration**: Working with partners worldwide to maximize our impact.  
+- **Passion**: Inspiring a shared commitment to environmental protection.  
+- **Integrity**: Upholding the highest ethical standards in all we do.  
+- **Environmental Stewardship**: Cultivating a sustainable world where ecosystems thrive and future generations can prosper.
+
